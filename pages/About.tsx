@@ -86,19 +86,19 @@ const About: React.FC = () => {
               name: "Missiyamiz",
               designation: "AI HERO Maqsadi",
               quote: "Har bir maktab o'quvchisiga zamonaviy texnologiyalar va sun'iy intellekt bo'yicha sifatli bilim olish imkoniyatini yaratish.",
-              src: "/About_01_Mission.png"
+              src: "/Our mission.mp4"
             },
             {
               name: "Vizionimiz",
               designation: "2030 Strategiyasi",
               quote: "2030 yilga qadar O'zbekistonning barcha hududlaridagi maktablarda AI va robototexnika laboratoriyalarini tashkil etish.",
-              src: "/About_02_Vision.png"
+              src: "/Our vision.mp4"
             },
             {
               name: "Qadriyatlarimiz",
               designation: "Asosiy Ustunlar",
               quote: "Innovatsiya, sifatli ta'lim, shaffoflik va doimiy rivojlanish - bizning faoliyatimizning asosiy ustunlaridir.",
-              src: "/About_03_Value.jpeg"
+              src: "/Our value.mp4"
             }
           ]}
           autoplay={true}
