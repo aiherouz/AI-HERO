@@ -42,7 +42,9 @@ export function ParticleSphere() {
         "/3D_19.png",
         "/3D_20.png",
         "/3D_21.png",
-        "/3D_22.png",                
+        "/3D_22.png", 
+        "/3D_23.png", 
+        "/3D_24.png",                
     ])
 
     useMemo(() => {
